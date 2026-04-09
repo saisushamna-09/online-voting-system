@@ -1,0 +1,150 @@
+/* Voter Portal Styles */
+
+.voter-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #2c3e50;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 24px;
+}
+
+.aadhar-info {
+  margin: 0;
+  font-size: 13px;
+  color: #95a5a6;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.dashboard-header .btn {
+  width: auto;
+  padding: 8px 16px;
+}
+
+.vote-status {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.vote-status.voted {
+  background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+  color: white;
+}
+
+.status-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.vote-status h2 {
+  margin: 0 0 12px 0;
+  font-size: 24px;
+}
+
+.vote-status p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.vote-status.voted p,
+.vote-status.voted strong {
+  color: white;
+}
+
+.status-message {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-top: 12px;
+}
+
+.voting-info {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.voting-info p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.projects-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.voting-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s;
+}
+
+.voting-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.voting-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .dashboard-header .btn {
+    width: 100%;
+  }
+
+  .projects-list {
+    grid-template-columns: 1fr;
+  }
+}
